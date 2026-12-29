@@ -51,7 +51,8 @@ class _EducationCard extends StatelessWidget {
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [
             Text(item.degree, style: Theme.of(context).textTheme.headlineSmall),
-            TechChip(item.tag, dotColor: AppColors.cyan),
+            if (item.tag case final tag?)
+              TechChip(tag, dotColor: AppColors.cyan),
           ],
         ),
         const SizedBox(height: 8),
