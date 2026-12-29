@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # Secrets can't be read in step `if:` conditions, so expose a flag.
-      # Deploys are skipped (not failed) until FIREBASE_SERVICE_ACCOUNT is set.
-      HAS_FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
+      # Deploys are skipped (not failed) until FIREBASE_SERVICE_ACCOUNT_AMRUT_PORTFOLIO_PROJECT is set.
+      HAS_FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_AMRUT_PORTFOLIO_PROJECT != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,7 +42,7 @@ jobs:
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_AMRUT_PORTFOLIO_PROJECT }}
           projectId: amrut-portfolio-project
 
       - name: Deploy live
@@ -50,6 +50,6 @@ jobs:
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_AMRUT_PORTFOLIO_PROJECT }}
           projectId: amrut-portfolio-project
           channelId: live

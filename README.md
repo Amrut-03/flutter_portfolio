@@ -57,7 +57,7 @@ CI (`.github/workflows/ci.yml`) runs format, analyze and tests on every push / P
 
 | Secret | Purpose |
 | --- | --- |
-| `FIREBASE_SERVICE_ACCOUNT` | Service account JSON (`firebase init hosting:github` creates it) |
+| `FIREBASE_SERVICE_ACCOUNT_AMRUT_PORTFOLIO_PROJECT` | Service account JSON (`firebase init hosting:github` creates it) |
 | `RECAPTCHA_SITE_KEY` | reCAPTCHA v3 site key registered in Firebase App Check (optional) |
 
 ## Testing
