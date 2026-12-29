@@ -137,9 +137,9 @@ class _LeftPane extends StatelessWidget {
         ),
         const SizedBox(height: 20),
         Text(
-          "I'm Amrut, a Flutter developer in Kolhapur. I build production apps with "
-          'Clean Architecture, Bloc and Riverpod, and Firebase, with a focus on '
-          'offline-first design and on-device AI using Google Gemma 3n and TensorFlow Lite.',
+          "I'm Amrut, a Flutter developer in Kolhapur. I build and ship "
+          'offline-first, AI-powered Android and iOS apps with on-device LLMs, TensorFlow Lite '
+          'and RAG, on Clean Architecture, Bloc and Firebase.',
           textAlign: textAlign,
           style: textTheme.bodyLarge,
         ),
@@ -344,7 +344,7 @@ class _LatestWorkCard extends StatelessWidget {
                   const SizedBox(height: 6),
                   Text(
                     'ExpenseFlow: an offline-first expense app whose on-device AI assistant '
-                    '(Gemma 3n + TensorFlow Lite) gives private budgeting and saving tips.',
+                    '(Qwen2.5 + TensorFlow Lite RAG) runs entirely on the phone. Live on Google Play.',
                     style: textTheme.bodyMedium!.copyWith(
                       color: AppColors.textPrimary,
                       fontWeight: FontWeight.w500,
@@ -373,7 +373,7 @@ class _TerminalCard extends StatelessWidget {
   static const _lines = [
     (r'whoami', 'amrut-khochikar · Flutter Developer'),
     (r'ls ./architecture', 'clean/  bloc/  riverpod/  provider/'),
-    (r'cat ai.txt', 'gemma-3n · tflite · on-device'),
+    (r'cat ai.txt', 'qwen · gemma · tflite · rag'),
     (r'cat firebase.txt', 'auth · firestore · offline sync'),
     (r'status', 'Open to opportunities ✓'),
   ];

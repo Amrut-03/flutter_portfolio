@@ -13,8 +13,12 @@ abstract final class AppLinks {
   static const String mailto = 'mailto:$email';
   static const String location = 'Kolhapur, Maharashtra, India';
   static const String github = 'https://github.com/Amrut-03';
-  static const String linkedin = 'https://www.linkedin.com/in/amrut-khochikar/';
+  static const String linkedin = 'https://www.linkedin.com/in/AmrutKhochikar';
   static const String leetcode = 'https://leetcode.com/u/Amrut_03/';
+  static const String expenseFlowPlay =
+      'https://play.google.com/store/apps/details?id=com.nextgen.expenseflowapp';
+  static const String beFitPlay =
+      'https://play.google.com/store/apps/details?id=com.nextgen.befit';
   static const String bodyPartSelector =
       'https://pub.dev/packages/flutter_body_part_selector';
 }
@@ -25,7 +29,6 @@ const List<EducationItem> educationItems = [
     institute:
         'Ashokrao Mane Group of Institutions, Vathar, Kolhapur, Maharashtra',
     period: 'Jul 2022 – Jun 2025',
-    tag: 'CGPA 6.92',
     icon: Icons.school_rounded,
   ),
 ];
@@ -34,93 +37,97 @@ const List<FocusArea> focusAreas = [
   FocusArea(
     name: 'On-device AI in Flutter',
     detail:
-        'Google Gemma 3n + TensorFlow Lite powering an offline assistant in ExpenseFlow',
+        'On-device LLMs (Qwen, Gemma), TensorFlow Lite and hybrid RAG, shipped in ExpenseFlow and BeFit',
     icon: Icons.auto_awesome_rounded,
   ),
   FocusArea(
     name: 'Clean Architecture',
-    detail: 'Layered, testable apps with flutter_bloc, Riverpod and get_it',
+    detail: 'Layered, testable apps with Bloc, Riverpod and GetIt',
     icon: Icons.account_tree_rounded,
   ),
   FocusArea(
     name: 'Offline-first + Firebase',
     detail:
-        'Local-first storage with Hive, synced to Cloud Firestore in the background',
+        'Encrypted Hive storage synced to Firestore with conflict detection',
     icon: Icons.cloud_sync_rounded,
   ),
 ];
 
 const List<SkillCategory> skillCategories = [
   SkillCategory(
-    label: 'Mobile Development',
+    label: 'Languages & Frameworks',
     icon: Icons.smartphone_rounded,
     skills: [
-      Skill(name: 'Flutter', core: true),
+      Skill(name: 'Flutter (Android, iOS, Web)', core: true),
       Skill(name: 'Dart', core: true),
       Skill(name: 'Java'),
-      Skill(name: 'Material Design'),
-      Skill(name: 'Responsive UI'),
-      Skill(name: 'Flutter Animations'),
+      Skill(name: 'SQL'),
+      Skill(name: 'Node.js'),
     ],
   ),
   SkillCategory(
-    label: 'State Management & Architecture',
+    label: 'State & Architecture',
     icon: Icons.account_tree_rounded,
     skills: [
-      Skill(name: 'Bloc (flutter_bloc)', core: true),
+      Skill(name: 'Bloc / Cubit', core: true),
       Skill(name: 'Riverpod', core: true),
       Skill(name: 'Clean Architecture', core: true),
       Skill(name: 'Provider'),
       Skill(name: 'GetX'),
       Skill(name: 'MVVM'),
-      Skill(name: 'get_it'),
-      Skill(name: 'GoRouter'),
+      Skill(name: 'SOLID'),
+      Skill(name: 'GetIt (DI)'),
     ],
   ),
   SkillCategory(
-    label: 'AI & Integrations',
+    label: 'AI / ML',
     icon: Icons.auto_awesome_rounded,
     skills: [
-      Skill(name: 'Google Gemma 3n', core: true),
+      Skill(name: 'On-device LLMs (Gemma, Qwen)', core: true),
       Skill(name: 'TensorFlow Lite', core: true),
-      Skill(name: 'Google Maps'),
-      Skill(name: 'Stripe Integration'),
-      Skill(name: 'Local Push Notifications'),
+      Skill(name: 'RAG / Embeddings', core: true),
+      Skill(name: 'Gemini (Firebase AI Logic)'),
+      Skill(name: 'ML Kit'),
     ],
   ),
   SkillCategory(
-    label: 'Backend & APIs',
+    label: 'Firebase & APIs',
     icon: Icons.dns_rounded,
     skills: [
-      Skill(name: 'RESTful APIs', core: true),
-      Skill(name: 'Firebase', core: true),
-      Skill(name: 'Cloud Firestore'),
-      Skill(name: 'Firebase Realtime Database'),
-      Skill(name: 'Node.js'),
-      Skill(name: 'Express.js'),
+      Skill(name: 'Firebase Auth', core: true),
+      Skill(name: 'Cloud Firestore', core: true),
+      Skill(name: 'REST APIs', core: true),
+      Skill(name: 'FCM (Push Notifications)'),
+      Skill(name: 'Crashlytics'),
+      Skill(name: 'Dio'),
+      Skill(name: 'Stripe'),
+      Skill(name: 'Google Maps'),
     ],
   ),
   SkillCategory(
-    label: 'Databases & Storage',
+    label: 'Storage & Testing',
     icon: Icons.storage_rounded,
     skills: [
       Skill(name: 'Hive', core: true),
-      Skill(name: 'SQL'),
+      Skill(name: 'Secure Storage'),
       Skill(name: 'MongoDB'),
-      Skill(name: 'Flutter Secure Storage'),
+      Skill(name: 'Unit Testing'),
+      Skill(name: 'Widget Testing'),
+      Skill(name: 'bloc_test'),
+      Skill(name: 'Mocktail'),
     ],
   ),
   SkillCategory(
-    label: 'Tools',
+    label: 'Tools & DevOps',
     icon: Icons.handyman_rounded,
     skills: [
       Skill(name: 'Git'),
-      Skill(name: 'GitHub'),
+      Skill(name: 'GitHub Actions (CI/CD)'),
       Skill(name: 'FVM'),
+      Skill(name: 'Flutter DevTools'),
       Skill(name: 'Jira'),
-      Skill(name: 'Android Studio'),
-      Skill(name: 'VS Code'),
-      Skill(name: 'Postman'),
+      Skill(name: 'Agile'),
+      Skill(name: 'Play Console'),
     ],
   ),
 ];
@@ -128,10 +135,15 @@ const List<SkillCategory> skillCategories = [
 const List<Project> projects = [
   Project(
     title: 'ExpenseFlow',
-    subtitle: 'Offline-first expense tracker with an on-device AI assistant',
+    subtitle: 'Private, offline-first expense tracker with on-device AI',
     icon: Icons.account_balance_wallet_rounded,
-    badge: 'AI',
+    badge: 'On-device AI',
     links: [
+      ProjectLink(
+        label: 'Google Play',
+        url: AppLinks.expenseFlowPlay,
+        icon: Icons.shop_rounded,
+      ),
       ProjectLink(
         label: 'View Code',
         url: 'https://github.com/Amrut-03/expense_flow_app',
@@ -140,20 +152,52 @@ const List<Project> projects = [
     ],
     tags: [
       'Flutter',
-      'Gemma 3n',
-      'TensorFlow Lite',
       'Clean Architecture',
       'Bloc',
+      'GetIt',
       'Hive',
-      'Cloud Firestore',
-      'get_it',
-      'GoRouter',
+      'Firebase',
+      'Qwen2.5 (MediaPipe)',
+      'TensorFlow Lite',
+      'ML Kit',
     ],
     bullets: [
-      'On-device AI assistant built on Google Gemma 3n + TensorFlow Lite that gives budgeting and saving tips — no data leaves the phone',
-      'Offline-first: expenses are stored locally with Hive and synced to Cloud Firestore in the background when connectivity returns',
-      'Conversational spending analysis focused on privacy and local data storage',
-      'Built with Clean Architecture, get_it for dependency injection, Bloc for state management, and GoRouter for navigation',
+      'On-device AI assistant (Qwen2.5-0.5B) with hybrid RAG: MiniLM on TFLite, an int8-quantised vector index and lexical search fused via RRF, with a low-RAM fallback — no data leaves the phone',
+      'Offline-first sync engine: AES-256 encrypted Hive (key in Keystore/Keychain) synced with Firestore via per-item status and conflict detection',
+      'Shipped 25 features, including receipt OCR, voice entry (EN/HI/MR), budgets, splits and PDF/CSV export, with GitHub Actions deploys to the Play Store',
+    ],
+  ),
+  Project(
+    title: 'BeFit',
+    subtitle: 'Fitness and nutrition app with an AI coach',
+    icon: Icons.fitness_center_rounded,
+    badge: 'AI coach',
+    links: [
+      ProjectLink(
+        label: 'Google Play',
+        url: AppLinks.beFitPlay,
+        icon: Icons.shop_rounded,
+      ),
+      ProjectLink(
+        label: 'View Code',
+        url: 'https://github.com/Amrut-03/befit_fitness_1.0',
+        icon: Icons.code_rounded,
+      ),
+    ],
+    tags: [
+      'Flutter',
+      'Clean Architecture',
+      'Bloc',
+      'Firebase',
+      'Gemma',
+      'Gemini',
+      'Health Connect',
+      'HealthKit',
+    ],
+    bullets: [
+      '1,500+ exercises, workout sessions, macro tracking and barcode food scanning, plus a streaming AI coach on on-device Gemma 3 1B with Gemini cloud fallback',
+      'Health Connect and HealthKit integration, guest-to-Google account linking, account deletion, Hindi/Marathi localization and accessibility',
+      'Hardened with emulator-tested Firestore Rules, App Check and Crashlytics, with no keys in the binary',
     ],
   ),
   Project(
@@ -168,38 +212,11 @@ const List<Project> projects = [
         icon: Icons.inventory_2_rounded,
       ),
     ],
-    tags: ['Flutter', 'Dart', 'Custom Widgets', 'pub.dev'],
+    tags: ['Flutter', 'Dart', 'CustomPainter', 'SVG', 'pub.dev'],
     bullets: [
-      'Reusable, customizable widget that renders a tappable muscle / body-part diagram',
-      'Originally built for the BeFit fitness app, then extracted and published as a standalone package',
-      'Lets fitness apps select target muscle groups with a single, themeable widget',
-    ],
-  ),
-  Project(
-    title: 'BeFit',
-    subtitle: 'Fitness tracking application',
-    icon: Icons.fitness_center_rounded,
-    links: [
-      ProjectLink(
-        label: 'View Code',
-        url: 'https://github.com/Amrut-03/befit_fitness_1.0',
-        icon: Icons.code_rounded,
-      ),
-    ],
-    tags: [
-      'Flutter',
-      'Clean Architecture',
-      'Bloc',
-      'Firebase',
-      'FL Charts',
-      'Pedometer',
-    ],
-    bullets: [
-      'Flutter fitness tracking app for activity tracking and visualization with a responsive mobile experience',
-      'Real-time step tracking using the pedometer package',
-      'Muscle-group selection powered by my own flutter_body_part_selector package',
-      'Firebase integration for storage alongside fitness API integration',
-      'Visualizes fitness data with charts for clear activity insights',
+      'Tappable SVG muscle diagram drawn with CustomPainter',
+      '130+ pub points and 240+ downloads on pub.dev',
+      'Originally built for BeFit, then extracted and published as a standalone package',
     ],
   ),
 ];
@@ -207,7 +224,7 @@ const List<Project> projects = [
 const List<Achievement> achievements = [
   Achievement(
     title:
-        'Published a reusable and customizable Flutter UI package, flutter_body_part_selector, on pub.dev',
+        'Published flutter_body_part_selector, an open-source Flutter package on pub.dev with 130+ pub points and 240+ downloads',
     icon: Icons.widgets_rounded,
     url: AppLinks.bodyPartSelector,
   ),
@@ -225,22 +242,15 @@ const List<Achievement> achievements = [
 
 const List<ExperienceItem> experienceItems = [
   ExperienceItem(
-    role: 'Software Engineer',
+    role: 'Software Engineer (Flutter)',
     company: 'Mitt Arv Technologies Pvt. Ltd.',
-    period: 'Oct 2025 – Apr 2026',
+    period: 'Apr 2025 – Apr 2026',
     mode: 'Hybrid / Remote',
     icon: Icons.work_rounded,
-    previousRoles: [
-      PreviousRole(
-        role: 'Software Engineer Intern',
-        period: 'Apr 2025 – Sep 2025',
-      ),
-    ],
     bullets: [
-      'Engineered cross-platform mobile applications using Flutter, improving application UI/UX and performance by approximately 30%',
-      'Resolved complex GetX state-management issues and introduced modular, maintainable application architecture',
-      'Optimized RESTful API consumption and data handling for reliable backend communication',
-      'Delivered production-ready features following clean coding practices, helping reduce post-release defects',
+      'As the sole Flutter developer, owned cross-platform apps end to end, building 30+ responsive screens from Figma and improving performance by 30% via Flutter DevTools profiling',
+      'Refactored GetX state management into a modular architecture, fixing recurring state bugs, and integrated 20+ REST endpoints with structured error handling and secure token storage',
+      'Ran Play Store releases for an app with 1K+ downloads',
     ],
   ),
   ExperienceItem(
@@ -250,21 +260,20 @@ const List<ExperienceItem> experienceItems = [
     mode: 'Remote',
     icon: Icons.rocket_launch_rounded,
     bullets: [
-      'Built a Flutter-based car wash mobile application from scratch',
-      'Implemented Riverpod state management and integrated REST APIs for backend communication',
-      'Conducted debugging, code reviews, and functional testing, improving application stability and reducing runtime issues',
+      'Built a Flutter car wash app from scratch with GetX and REST APIs',
+      'Handled debugging, code reviews and testing',
     ],
   ),
   ExperienceItem(
-    role: 'Mobile App Developer Intern',
-    company: 'Digital Development and Leadership Group (DDLG)',
-    period: 'Mar 2024 – Apr 2024',
+    role: 'Mobile Application Developer Intern',
+    company: 'Digital Development Leadership Group',
+    period: 'Feb 2024 – Mar 2024',
     mode: 'Remote',
     icon: Icons.near_me_rounded,
     bullets: [
-      'Contributed to a Flutter-based ride-services application with real-time ride workflows and user operations',
-      'Integrated Firebase services and enhanced the Google Maps UI by approximately 50%',
-      'Contributed to Stripe payment gateway integration',
+      'Integrated Firebase Auth and Firestore in a ride app',
+      'Improved Google Maps live tracking',
+      'Contributed to Stripe payments',
     ],
   ),
 ];
@@ -278,7 +287,7 @@ const List<ContactLink> contactLinks = [
   ),
   ContactLink(
     label: 'LinkedIn',
-    value: 'linkedin.com/in/amrut-khochikar',
+    value: 'linkedin.com/in/AmrutKhochikar',
     icon: Icons.work_outline_rounded,
     url: AppLinks.linkedin,
   ),

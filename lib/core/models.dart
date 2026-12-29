@@ -5,14 +5,14 @@ class EducationItem {
     required this.degree,
     required this.institute,
     required this.period,
-    required this.tag,
     required this.icon,
+    this.tag,
   });
 
   final String degree;
   final String institute;
   final String period;
-  final String tag;
+  final String? tag;
   final IconData icon;
 }
 
