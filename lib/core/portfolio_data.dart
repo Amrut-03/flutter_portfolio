@@ -13,7 +13,7 @@ abstract final class AppLinks {
   static const String mailto = 'mailto:$email';
   static const String location = 'Kolhapur, Maharashtra, India';
   static const String github = 'https://github.com/Amrut-03';
-  static const String linkedin = 'https://www.linkedin.com/in/AmrutKhochikar';
+  static const String linkedin = 'https://www.linkedin.com/in/amrut-khochikar/';
   static const String leetcode = 'https://leetcode.com/u/Amrut_03/';
   static const String expenseFlowPlay =
       'https://play.google.com/store/apps/details?id=com.nextgen.expenseflowapp';
@@ -287,7 +287,7 @@ const List<ContactLink> contactLinks = [
   ),
   ContactLink(
     label: 'LinkedIn',
-    value: 'linkedin.com/in/AmrutKhochikar',
+    value: 'linkedin.com/in/amrut-khochikar',
     icon: Icons.work_outline_rounded,
     url: AppLinks.linkedin,
   ),
